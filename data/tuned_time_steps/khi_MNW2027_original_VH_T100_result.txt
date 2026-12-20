@@ -1,0 +1,16 @@
+# experiment = tuned_time_steps
+# case = khi
+# operator = MNW2027
+# variant = original
+# splitting = VH
+# T = 100.0
+# c0 = 1.97
+# rel = 0.04
+# floor = 0.2
+# up = 1.25
+# down = 1.5
+# checks = 0.9,0.8
+# errtol = 0.01
+# trixi_version = 0.18.14
+status cfl_max cfl_fail robust nsteps rhs l2 linf l2_reference l2_spread runs
+FAILING 0.0 0.2594238683127572 0.0 NaN NaN NaN NaN NaN NaN 6

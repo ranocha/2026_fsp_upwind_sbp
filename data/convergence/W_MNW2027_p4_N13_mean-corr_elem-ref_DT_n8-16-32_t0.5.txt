@@ -1,0 +1,16 @@
+# experiment = convergence
+# family = W
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 13
+# variant = mean-corr(elem-ref)
+# splitting = DT
+# ns = 8,16,32
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+8 0.001084931132183634 0.004725291734197334 1297 144 0
+16 0.00012425616192775357 0.0007809077703604395 2188 243 0
+32 1.57337522928888e-5 0.00014020459620334158 4474 495 2

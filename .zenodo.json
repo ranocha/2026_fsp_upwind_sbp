@@ -1,0 +1,23 @@
+{
+    "license": "MIT",
+    "title": "Reproducibility repository for Scaling and free-stream preservation of upwind summation-by-parts methods on curved meshes",
+    "upload_type": "software",
+    "creators": [
+        {
+            "affiliation": "Department of Mathematics, University of Hamburg, Germany",
+            "name": "Lampert, Joshua",
+            "orcid": "0009-0007-0971-6709"
+        },
+        {
+            "affiliation": "Department of Mathematics; Applied Mathematics, Linköping University, Sweden",
+            "name": "Winters, Andrew R.",
+            "orcid": "0000-0002-5902-1522"
+        },
+        {
+            "affiliation": "Institute of Mathematics, Johannes Gutenberg University Mainz, Germany",
+            "name": "Ranocha, Hendrik",
+            "orcid": "0000-0002-3456-2277"
+        }
+    ],
+    "access_right": "open"
+}

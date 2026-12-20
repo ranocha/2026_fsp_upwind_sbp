@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = affine
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 13
+# variant = original
+# splitting = DT
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.004758645776409249 0.007748099754394833 694 77 0
+4 0.0010065782581695358 0.0022007334562825775 1279 141 1
+8 0.00025910851769194186 0.0006532616685690495 4978 550 3
+16 7.397279284926515e-5 0.0001953448761614629 19756 2193 2

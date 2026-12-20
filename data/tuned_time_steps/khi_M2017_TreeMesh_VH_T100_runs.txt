@@ -1,0 +1,19 @@
+# experiment = tuned_time_steps
+# case = khi
+# operator = M2017
+# variant = TreeMesh
+# splitting = VH
+# T = 100.0
+# c0 = 0.92
+# rel = 0.04
+# floor = 0.2
+# up = 1.25
+# down = 1.5
+# checks = 0.9,0.8
+# errtol = 0.01
+# trixi_version = 0.18.14
+reference cfl passed t nsteps nf dt_min dt_max l2 linf failure rho_min p_min wall
+false 0.92 false 44.978162754257255 1591 6364 8.896461578621672e-5 0.03428188711273788 NaN NaN positivity NaN NaN 2.287903625
+false 0.6133333333333334 false 44.97796976122837 2388 9552 5.900947743760538e-5 0.022854578672512456 NaN NaN positivity NaN NaN 3.431337625
+false 0.4088888888888889 false 44.97789309529291 3583 14332 3.930113935021789e-5 0.015236385777986642 NaN NaN positivity NaN NaN 5.174546417
+false 0.2725925925925926 false 44.97787908767133 5376 21504 2.6203852879377826e-5 0.010157599323531984 NaN NaN positivity NaN NaN 7.909324291

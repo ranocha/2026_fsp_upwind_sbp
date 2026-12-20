@@ -1,0 +1,20 @@
+# experiment = cost_per_rhs
+# mesh = warped
+# operator = M2017
+# state = vortex
+# accuracy_order = 8
+# num_nodes = 17
+# splitting = LF
+# rounds = 20
+# target = 0.1
+# cpu = Apple M4 Max
+# julia_version = 1.10.14
+# load_average_start = 2.32470703125
+# load_average_end = 2.23779296875
+# trixi_version = 0.18.14
+variant t_min_us t_median_us ratio_min ratio_median alloc_bytes samples
+original 390.375 432.833 0.9067059659684769 0.8984597820446291 0 4620
+element-scaled 430.54200000000003 481.75 1.0 1.0 0 4160
+line-frozen 493.666 530.625 1.1466151966590947 1.1014530358069539 0 3780
+mean-corr(elem-ref) 550.042 613.8340000000001 1.2775571256695049 1.274175402179554 0 3280
+builtin 445.416 482.625 1.034547152194211 1.0018162947586922 0 4160

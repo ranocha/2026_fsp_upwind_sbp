@@ -1,0 +1,12 @@
+# experiment = kelvin_helmholtz
+# mesh = S16
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 9
+# variant = element-scaled
+# splitting = DT
+# T = 100.0
+# tol = 1.0e-6
+# trixi_version = 0.18.14
+tend completed nf naccept nreject retcode
+10.0 true 16862 4206 9 Success

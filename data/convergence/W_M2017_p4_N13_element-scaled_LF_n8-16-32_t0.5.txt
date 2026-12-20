@@ -1,0 +1,16 @@
+# experiment = convergence
+# family = W
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = element-scaled
+# splitting = LF
+# ns = 8,16,32
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+8 0.000972335428626584 0.004926446395709494 1135 126 0
+16 0.0001385232868070172 0.0009555386962021295 1387 154 0
+32 1.9023356725586835e-5 0.000146300558163448 2467 274 0

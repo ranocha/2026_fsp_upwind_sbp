@@ -1,0 +1,10 @@
+# experiment = kelvin_helmholtz_spectral_radius
+# mesh = warped
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 17
+# variant = mean-corr(elem-ref)
+# splitting = LF
+# trixi_version = 0.18.14
+rho arnoldi_rel_diff
+3302.2089373919835 2.754200957651179e-16

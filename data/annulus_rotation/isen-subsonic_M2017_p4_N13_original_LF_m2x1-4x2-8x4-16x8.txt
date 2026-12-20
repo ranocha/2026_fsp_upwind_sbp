@@ -1,0 +1,15 @@
+# experiment = annulus_rotation
+# state = isen-subsonic
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = original
+# splitting = LF
+# meshes = 2x1,4x2,8x4,16x8
+# tol = 1.0e-8
+# trixi_version = 0.18.14
+n_theta n_r error_l2 error_max completed tend nf naccept nreject retcode
+2 1 0.021856007994591833 0.027524090909029297 true 6.283185307179586 1358 339 0 Success
+4 2 0.0026623348105593494 0.0028169467618681665 true 6.283185307179586 4430 923 184 Success
+8 4 0.0005283749308060121 0.0010709798251653524 true 6.283185307179586 17078 3733 536 Success
+16 8 0.0001093219947365538 0.0003269032119206372 true 6.283185307179586 74910 16048 2679 Success

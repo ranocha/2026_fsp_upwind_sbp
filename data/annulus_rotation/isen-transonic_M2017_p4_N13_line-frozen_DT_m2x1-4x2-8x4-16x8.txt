@@ -1,0 +1,15 @@
+# experiment = annulus_rotation
+# state = isen-transonic
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = line-frozen
+# splitting = DT
+# meshes = 2x1,4x2,8x4,16x8
+# tol = 1.0e-8
+# trixi_version = 0.18.14
+n_theta n_r error_l2 error_max completed tend nf naccept nreject retcode
+2 1 0.10217068106742756 0.127117782768984 true 6.283185307179586 1442 360 0 Success
+4 2 0.052165109335784984 0.06276836427037935 true 6.283185307179586 1750 437 0 Success
+8 4 0.004074452672540378 0.008763294527938115 true 6.283185307179586 2374 592 1 Success
+16 8 0.0006339656639359907 0.0013690402091572906 true 6.283185307179586 4302 1074 1 Success

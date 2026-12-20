@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = S
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = line-frozen
+# splitting = DT
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.003506095261104951 0.008164553063438662 586 65 0
+4 0.0006444780725253515 0.0015038621577314615 586 65 0
+8 9.584633920472993e-5 0.000262753908489996 577 64 0
+16 1.3228850375845162e-5 4.1604337776113276e-5 901 99 1

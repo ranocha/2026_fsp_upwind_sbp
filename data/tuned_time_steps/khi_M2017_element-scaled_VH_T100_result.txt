@@ -1,0 +1,16 @@
+# experiment = tuned_time_steps
+# case = khi
+# operator = M2017
+# variant = element-scaled
+# splitting = VH
+# T = 100.0
+# c0 = 2.41
+# rel = 0.04
+# floor = 0.2
+# up = 1.25
+# down = 1.5
+# checks = 0.9,0.8
+# errtol = 0.01
+# trixi_version = 0.18.14
+status cfl_max cfl_fail robust nsteps rhs l2 linf l2_reference l2_spread runs
+OK 1.823703795556872 1.8705098765071768 1.823703795556872 95633 382532 NaN NaN NaN NaN 8

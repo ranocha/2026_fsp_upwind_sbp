@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = affine
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = mean-corr(elem-ref)
+# splitting = VH
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.002975810053785497 0.006431114064601839 595 66 0
+4 0.0004367861777777928 0.0009038699419067209 586 65 0
+8 6.209526844817089e-5 0.00016715215532814298 577 64 0
+16 8.625309973412006e-6 3.202852778416698e-5 604 67 0

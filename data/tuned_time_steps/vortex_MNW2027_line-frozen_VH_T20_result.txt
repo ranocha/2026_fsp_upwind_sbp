@@ -1,0 +1,16 @@
+# experiment = tuned_time_steps
+# case = vortex
+# operator = MNW2027
+# variant = line-frozen
+# splitting = VH
+# T = 20.0
+# c0 = 3.73
+# rel = 0.04
+# floor = 0.2
+# up = 1.25
+# down = 1.5
+# checks = 0.9,0.8
+# errtol = 0.01
+# trixi_version = 0.18.14
+status cfl_max cfl_fail robust nsteps rhs l2 linf l2_reference l2_spread runs
+OK 1.8346326935476442 1.8817192689978235 1.8346326935476442 85795 343180 2.1744797486325533e-5 0.000369680193660904 2.1742313863650496e-5 5.977311978710986e-10 11

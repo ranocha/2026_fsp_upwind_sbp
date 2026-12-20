@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = S
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 13
+# variant = element-scaled
+# splitting = DT
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.003346652171878365 0.005529509884348305 613 68 0
+4 0.000540330800482847 0.000987111519076711 613 68 0
+8 7.143278077363713e-5 0.00016042883652078732 739 81 1
+16 9.903392780310762e-6 2.6232825820926564e-5 1342 147 2

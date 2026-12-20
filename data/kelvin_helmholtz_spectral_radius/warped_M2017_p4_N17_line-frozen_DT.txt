@@ -1,0 +1,10 @@
+# experiment = kelvin_helmholtz_spectral_radius
+# mesh = warped
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 17
+# variant = line-frozen
+# splitting = DT
+# trixi_version = 0.18.14
+rho arnoldi_rel_diff
+2846.0430109649164 2.7162994147614403e-15

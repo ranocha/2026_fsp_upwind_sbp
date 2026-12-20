@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = S
+# operator = MNW2027
+# accuracy_order = 4
+# num_nodes = 13
+# variant = line-frozen
+# splitting = VH
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.002034367658426661 0.002947547568507014 559 62 0
+4 0.0003501976588344242 0.0005534424270060567 577 64 0
+8 5.133790868090691e-5 0.0001022310215326172 577 64 0
+16 7.271653045566259e-6 1.877127882443652e-5 829 90 2

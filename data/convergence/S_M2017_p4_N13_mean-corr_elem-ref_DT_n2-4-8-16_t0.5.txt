@@ -1,0 +1,17 @@
+# experiment = convergence
+# family = S
+# operator = M2017
+# accuracy_order = 4
+# num_nodes = 13
+# variant = mean-corr(elem-ref)
+# splitting = DT
+# ns = 2,4,8,16
+# t_end = 0.5
+# tol = 1.0e-10
+# dt0 = 0.0001
+# trixi_version = 0.18.14
+n error_l2 error_max nf naccept nreject
+2 0.003736561281123993 0.008401470378843978 586 65 0
+4 0.0006496014680488391 0.0014435299134314405 586 65 0
+8 9.569897777987309e-5 0.0002480765171799515 577 64 0
+16 1.318764521609699e-5 3.937817379895403e-5 910 99 2
