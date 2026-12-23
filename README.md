@@ -37,19 +37,20 @@ use the implementations provided here, please **also** cite this repository as
 
 Upwind summation-by-parts operators combined with flux vector splitting yield
 high-order finite difference methods with built-in dissipation. On curved
-meshes, the formulation of Ranocha et al. (2025) evaluates the flux vector
-splitting with the contravariant vectors of the mapping, whose length is
-proportional to the element size. We show that this scales the dissipation
-incorrectly. As a consequence, the scheme depends on the unit of length, loses
-one order of the truncation error under element refinement in two space
-dimensions, requires time steps proportional to the square of the grid spacing,
-and does not reduce to the Cartesian scheme. Moreover, it preserves free streams
-only under conditions on the splitting, the operator, and the mesh, and we
-correct the corresponding theorem. We compare correctly scaled alternatives that
-only use the upwind operators, including two variants that preserve free streams
-for every splitting and every mesh. Numerical experiments for the compressible
-Euler equations illustrate the accuracy, time step restrictions, robustness, and
-cost of the variants.
+meshes, the formulation of Ranocha et al. [J. Comput. Phys. 520 (2025) 113471,
+https://doi.org/10.1016/j.jcp.2024.113471] evaluates the flux vector splitting
+with the contravariant vectors of the mapping, whose length is proportional to
+the element size. We show that this scales the dissipation incorrectly. As a
+consequence, the scheme depends on the unit of length, loses one order of the
+truncation error under element refinement in two space dimensions, requires time
+steps proportional to the square of the grid spacing, and does not reduce to the
+Cartesian scheme. Moreover, it preserves free streams only under conditions on
+the splitting, the operator, and the mesh, and we correct the corresponding
+theorem. We compare correctly scaled alternatives that only use the upwind
+operators, including two variants that preserve free streams for every splitting
+and every mesh. Numerical experiments for the compressible Euler equations
+illustrate the accuracy, time step restrictions, robustness, and cost of the
+variants.
 
 
 ## Numerical experiments
