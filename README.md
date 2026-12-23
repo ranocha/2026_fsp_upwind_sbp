@@ -1,7 +1,7 @@
 # Scaling and free-stream preservation of upwind summation-by-parts methods on curved meshes
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-success.svg)](https://opensource.org/licenses/MIT)
-<!-- TODO: Zenodo DOI badge once the DOI exists -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25576739.svg)](https://doi.org/10.5281/zenodo.25576739)
 
 This repository contains information and code to reproduce the results presented
 in the article
@@ -28,7 +28,7 @@ use the implementations provided here, please **also** cite this repository as
   author={Lampert, Joshua and Winters, Andrew R. and Ranocha, Hendrik},
   year={2026},
   howpublished={\url{https://github.com/ranocha/2026_fsp_upwind_sbp}},
-  doi={TODO}
+  doi={10.5281/zenodo.25576739}
 }
 ```
 
