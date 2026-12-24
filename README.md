@@ -11,8 +11,8 @@ in the article
          methods on curved meshes},
   author={Lampert, Joshua and Winters, Andrew R. and Ranocha, Hendrik},
   year={2026},
-  month={TODO},
-  eprint={TODO},
+  month={12},
+  eprint={2612.39647},
   eprinttype={arxiv},
   eprintclass={math.NA}
 }
